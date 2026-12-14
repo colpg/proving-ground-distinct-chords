@@ -1,0 +1,20 @@
+name = "distinct_chords"
+defaultTargets = ["DistinctChords"]
+
+[[lean_lib]]
+name = "DistinctChords"
+
+[[lean_lib]]
+name = "Problems"
+globs = ["Problems.+"]
+
+[[lean_lib]]
+name = "Proofs"
+globs = ["Proofs.+"]
+
+[[lean_lib]]
+name = "Cuts"
+globs = ["Cuts.+"]
+
+[[lean_lib]]
+name = "Checks"

@@ -1,0 +1,16 @@
+id = "below_56"
+kind = "settle"
+theorem = "DistinctChords.below_56"
+statement = "DistinctChords.below_56.Statement"
+level = "hard"
+standing = "open"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "A yes gives a scale, a no proves 56 minimal together with at_56. Do not assume monotonicity in the modulus. A shift stabilising a chord is legal. Pilot found no solution at 52 to 55 with 0 and 1 fixed; not a checked exclusion. See README for a split and the independent checker."
+
+[source]
+id = "Next case of Andrew D'Amelio's a_4(n), n = 13; threshold below the Bose quotient"
+address = "https://github.com/andrewdamelio/every-chord-different/tree/17f51bd9833ddacbba3780115e2fe350db345e28"
+in_words = "In some positive modulus less than 56, can one choose 13 distinct residues so that no two different four-element subsets are translates of one another?"
+unsolved_as_of = 2026-12-14

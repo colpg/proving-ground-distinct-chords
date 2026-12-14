@@ -1,0 +1,15 @@
+id = "at_56"
+kind = "prove"
+theorem = "DistinctChords.at_56"
+statement = "DistinctChords.at_56.Statement"
+level = "warm-up"
+standing = "known"
+places = 1
+uses = []
+fidelity = "unreviewed"
+note = "Known upper bound: projecting a 13-mark Bose ruler modulo 168 to 56 keeps 13 marks and has at most three representations per nonzero difference. The reference scale was found separately by search; this is not a priority claim."
+
+[source]
+id = "Bose quotient construction, q=13 and g=3; explicit alternative certificate in this repository"
+address = "https://arxiv.org/abs/2607.07931v2"
+in_words = "Thirteen residues modulo 56 can give 715 four-note subsets pairwise distinct up to translation."

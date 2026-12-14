@@ -1,0 +1,15 @@
+id = "known_48"
+kind = "prove"
+theorem = "DistinctChords.known_48"
+statement = "DistinctChords.known_48.Statement"
+level = "warm-up"
+standing = "known"
+places = 1
+uses = []
+fidelity = "unreviewed"
+note = "Calibration with a published 12-note scale. No minimality claim. See reference/proofs/known_48.lean."
+
+[source]
+id = "D'Amelio, every-chord-different, verifier/cases.json, k=4 n=12"
+address = "https://github.com/andrewdamelio/every-chord-different/blob/17f51bd9833ddacbba3780115e2fe350db345e28/verifier/cases.json"
+in_words = "Twelve notes in 48 equal steps can have all 495 four-note chords distinct under transposition."

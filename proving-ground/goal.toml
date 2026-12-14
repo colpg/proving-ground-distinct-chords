@@ -1,0 +1,7 @@
+title = "Can 13 notes give 715 distinct four-note chords in fewer than 56 steps per octave?"
+licence = "Apache-2.0"
+statements = "DistinctChords.Statements"
+roots = ["below_56"]
+permitted_axioms = ["propext", "Quot.sound", "Classical.choice"]
+may_import = ["DistinctChords"]
+report_to = "https://github.com/andrewdamelio/every-chord-different"
