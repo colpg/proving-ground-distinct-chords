@@ -1,0 +1,2 @@
+6 plus, 3 minus: tried 43,743,700 = C(26,2)*C(24,6), as the program reported | listed 222480, autocorrelation recomputed here differs on 0 | independent random search: 300 sequences with every off-peak value in {-1,0,1} (from 55739 random tries), in the list: 300
+7 plus, 4 minus: tried 637,408,200 = C(26,3)*C(23,7), as the program reported | listed 277344, autocorrelation recomputed here differs on 0 | independent random search: 100 sequences with every off-peak value in {-1,0,1} (from 221003 random tries), in the list: 100
