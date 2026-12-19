@@ -1,0 +1,41 @@
+control: 20 random 13-sets pass every test (as any real set must)
+pattern (b): r(27) = 2, even pair a
+  a =  2: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+  a =  4: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+  a =  6: order 9: norm 1000 has 2^3, but 2 has order 6 modulo 9
+  a =  8: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+  a = 10: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+  a = 12: order 9: norm 1000 has 2^3, but 2 has order 6 modulo 9
+  a = 14: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+  a = 16: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+  a = 18: order 27: norm 1000000000 has 2^9, but 2 has order 18 modulo 27
+  a = 20: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+  a = 22: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+  a = 24: order 9: norm 1000 has 2^3, but 2 has order 6 modulo 9
+  a = 26: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+pattern (iv): r(27) = 4, even pair a, odd pair b
+  pairs (a, b) that survive: 4 of 169: [(6, 15), (12, 3), (18, 9), (24, 21)]
+  by class under multipliers (23 classes):
+    (a, b) = (2, 1)    class of  9 pairs: order 18: norm 639 has the prime 71 once, but 71 has order 2 modulo 18
+    (a, b) = (2, 3)    class of  9 pairs: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+    (a, b) = (2, 5)    class of  9 pairs: order 27: norm 2035196767 has 53^1, but 53 has order 2 modulo 27
+    (a, b) = (2, 7)    class of  9 pairs: order 9: norm 1207 has 17^1, but 17 has order 2 modulo 9
+    (a, b) = (2, 9)    class of  9 pairs: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+    (a, b) = (2, 11)   class of  9 pairs: order 9: norm 1207 has 17^1, but 17 has order 2 modulo 9
+    (a, b) = (2, 13)   class of  9 pairs: order 27: norm 2034837397 has 593^1, but 593 has order 2 modulo 27
+    (a, b) = (2, 15)   class of  9 pairs: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+    (a, b) = (2, 17)   class of  9 pairs: order 18: norm 639 has the prime 71 once, but 71 has order 2 modulo 18
+    (a, b) = (2, 19)   class of  9 pairs: order 18: norm 639 has the prime 71 once, but 71 has order 2 modulo 18
+    (a, b) = (2, 21)   class of  9 pairs: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+    (a, b) = (2, 23)   class of  9 pairs: order 27: norm 1990624789 has 431^1, but 431 has order 2 modulo 27
+    (a, b) = (2, 25)   class of  9 pairs: order 9: norm 1207 has 17^1, but 17 has order 2 modulo 9
+    (a, b) = (6, 1)    class of  9 pairs: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+    (a, b) = (6, 3)    class of  3 pairs: order 54: norm 260917119 has 71^3, but 71 has order 6 modulo 54
+    (a, b) = (6, 5)    class of  9 pairs: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+    (a, b) = (6, 7)    class of  9 pairs: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+    (a, b) = (6, 9)    class of  3 pairs: order 9: norm 1000 has 2^3, but 2 has order 6 modulo 9
+    (a, b) = (6, 15)   class of  3 pairs: SURVIVES
+    (a, b) = (6, 21)   class of  3 pairs: order 27: norm 1758416743 has 17^3, but 17 has order 6 modulo 27
+    (a, b) = (18, 1)   class of  9 pairs: order 3: norm 10 has 2^1, but 2 has order 2 modulo 3
+    (a, b) = (18, 3)   class of  3 pairs: order 9: norm 1000 has 2^3, but 2 has order 6 modulo 9
+    (a, b) = (18, 9)   class of  1 pairs: SURVIVES

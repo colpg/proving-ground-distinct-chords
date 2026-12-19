@@ -1,0 +1,8 @@
+(a, b) = (12, 3)  quotient Z_2   autocorrelation [89, 80] : 2 vectors, 1 up to shifts and multipliers: [(5, 8)]
+(a, b) = (12, 3)  quotient Z_3   autocorrelation [61, 54, 54] : 6 vectors, 1 up to shifts and multipliers: [(3, 4, 6)]
+(a, b) = (12, 3)  quotient Z_6   autocorrelation [35, 27, 27, 26, 27, 27] : 24 vectors, 2 up to shifts and multipliers: [(0, 2, 3, 3, 2, 3), (1, 1, 2, 3, 2, 4)]
+(a, b) = (12, 3)  quotient Z_9   autocorrelation [29, 18, 18, 16, 18, 18, 16, 18, 18] : 0 vectors, 0 up to shifts and multipliers
+(a, b) = (18, 9)  quotient Z_2   autocorrelation [89, 80] : 2 vectors, 1 up to shifts and multipliers: [(5, 8)]
+(a, b) = (18, 9)  quotient Z_3   autocorrelation [61, 54, 54] : 6 vectors, 1 up to shifts and multipliers: [(3, 4, 6)]
+(a, b) = (18, 9)  quotient Z_6   autocorrelation [35, 27, 27, 26, 27, 27] : 24 vectors, 2 up to shifts and multipliers: [(0, 2, 3, 3, 2, 3), (1, 1, 2, 3, 2, 4)]
+(a, b) = (18, 9)  quotient Z_9   autocorrelation [25, 18, 18, 18, 18, 18, 18, 18, 18] : 36 vectors, 2 up to shifts and multipliers: [(0, 1, 2, 1, 1, 2, 3, 1, 2), (0, 1, 2, 3, 1, 2, 1, 1, 2)]
